@@ -440,7 +440,7 @@ function build(){
   /* frame the camera on the molecule */
   const height = (n-1)*state.rise;
   root.position.set(0, -height/2, 0);
-  const dist = Math.max(height*0.95, state.radius*3.2);
+  const dist = Math.max(height*1.55, state.radius*3.4);
   if(!controls._placed){ controls._placed = true; camera.position.set(dist*0.72, height*0.35, dist*0.72); }
   controls.target.set(0, 0, 0);
 
